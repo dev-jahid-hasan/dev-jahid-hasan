@@ -1,4 +1,5 @@
-<h1 align="center">Hi 👋, I'm Md. Jahid Hasan</h1>
+<img src="https://i.ibb.co.com/9mS6k4GD/Md-Jahid-Hasan-Digital-Expertise.png" alt="Web designer WordPress Developer Portfolio Md Jahid Hasan Digital Expertise" border="0">
+
 <h3 align="center">Professional Web Designer, Developer & WordPress Expert | Helping Businesses and Creators Build Stunning, Functional Websites.</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=dev-jahid-hasan&label=Profile%20views&color=0e75b6&style=flat" alt="dev-jahid-hasan" /> </p>

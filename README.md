@@ -9,7 +9,7 @@
 
 - 🔭 I’m currently working on **Freelancer**
 
-- 🌱 I’m currently learning **PHP, JavaScript, Python**
+- 🌱 I’m currently learning **PHP, JavaScript**
 
 - 🤝 I’m looking for help with **Web Design & Development | Helping Businesses and Creators Build Stunning, Functional Websites.**
 

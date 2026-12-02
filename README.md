@@ -6,7 +6,7 @@
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=dev-jahid-hasan" alt="dev-jahid-hasan" /></a> </p>
 
-<p align="left"> <a href="https://twitter.com/" target="blank"><img src="https://img.shields.io/twitter/follow/?logo=twitter&style=for-the-badge" alt="devjahidhasan" /></a> </p>
+<p align="left"> <a href="https://twitter.com/devjahidhasan" target="blank"><img src="https://img.shields.io/twitter/follow/devjahidhasan?logo=twitter&style=for-the-badge" alt="devjahidhasan" /></a> </p>
 
 - 🔭 I’m currently working on **Freelancer**
 
